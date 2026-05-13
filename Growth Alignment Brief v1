@@ -1,0 +1,245 @@
+# Growth Alignment Brief v1
+
+## Artifact-led contributor activation for Post Fiat
+
+Post Fiat is its own Layer 1 blockchain focused on verified human work, Task Node proof, portable reputation, AI-assisted coordination, and contribution-based rewards.
+
+This brief is not a campaign plan, posting calendar, social strategy, or doctrine document.
+
+It is a compact internal-facing alignment page for the official Post Fiat growth/account owner. Its purpose is to identify the two existing public assets with the clearest contributor-activation potential, define the intended conversion path for each, and clarify what approval or direction is needed before wider distribution.
+
+---
+
+## Selected growth opportunities
+
+
+This brief focuses on two already completed artifact-led opportunities:
+
+1. [First Atomic Proof Options v1](https://github.com/DEX3333/FIrst-Atomic-Proof-Options-V1/blob/main/first-atomic-proof-options-v1.md)
+2. [Completion Exemplar Card v1](https://github.com/DEX3333/Completion-Exemplar-Card-v1/blob/main/Completion-Exemplar-Card-v1.md)
+
+Together, these assets create a practical newcomer path:
+
+**Choose one small proof action → submit one reviewable response → understand how completed work becomes Task Node proof, reputation, and rewards**
+
+---
+
+## Approval status
+
+This two-asset activation path is approval-ready in concept, but should not be treated as distribution-ready until the operating defaults are confirmed.
+
+The core path is:
+
+**First Atomic Proof Options v1 → official proof-submission destination → reviewable response → Completion Exemplar Card v1 → fuller Task Node participation**
+
+The main bottleneck is not copy quality.
+
+The main bottleneck is operational trust: where the proof goes, what counts as acceptable evidence, who reviews it, and whether the public framing is approved.
+
+## Approval defaults to confirm or correct
+
+Please approve or correct the following four defaults before wider distribution:
+
+1. **Official submission destination**  
+   Completed First Atomic Proof responses should go to the approved Post Fiat proof-submission location.
+
+2. **Approved beginner proof options**  
+   Clarity Signal, Friction Signal, and Discovery Signal are treated as beginner-safe first proof options unless corrected.
+
+3. **Exemplar role**  
+   Completion Exemplar Card v1 is treated as dual-use: a newcomer scaffold and a reviewer calibration reference.
+
+4. **Public framing**  
+   The public contributor activation frame is approved as:  
+   **Context → Tasks → Proof → Reputation → Rewards**
+
+If these defaults are approved, the two-asset pair can become operationally live.
+
+If they are not approved, the next step is not a campaign. The next step is a lightweight intake and evidence standard.
+
+---
+
+## Opportunity 1: First Atomic Proof Options v1
+
+### Growth role
+
+First Atomic Proof Options v1 gives newcomers a small, low-friction way to participate in Post Fiat without needing a wallet, private account details, or full onboarding sequence.
+
+Its growth value is practical activation.
+
+Instead of asking a newcomer to understand the whole network, it asks them to complete one simple proof-backed response in under 30 minutes.
+
+### Intended reader
+
+A newcomer who is curious about Post Fiat but has not yet completed a Task Node contribution.
+
+This person may understand AI, crypto, or online work broadly, but still needs a small first action that feels safe, specific, and reviewable.
+
+### Destination assumption
+
+The current implementation assumption is Discord-based intake.
+
+The future product assumption is Task Node-native intake.
+
+For v1 distribution, the key approval question is which path should be treated as the official operating default:
+
+1. Discord entry or verification step
+2. Existing Task Node or proof-submission channel
+3. Future pre-sign-in Task Node micro-task flow
+4. Another approved contributor intake path
+
+### Implementation intent
+
+The First Atomic Proof Options repository already includes two open implementation notes that clarify the intended future path.
+
+One issue proposes the page as a Discord entry or verification step, where a newcomer completes one lightweight proof action before being routed deeper into Task Node or contributor channels.
+
+A second issue preserves a future Task Node-native version of the same idea: a pre-sign-in micro-task flow where a newcomer can complete a Clarity Signal, Friction Signal, or Discovery Signal before creating an account, then optionally attach that proof to their contributor history after signing in.
+
+These issues make the growth intent legible without expanding the current v1 page into a full onboarding system or product spec.
+
+### Conversion path
+
+1. Newcomer reads First Atomic Proof Options v1.
+2. Newcomer chooses one of the three small proof actions:
+   - Clarity Signal
+   - Friction Signal
+   - Discovery Signal
+3. Newcomer reviews a public Post Fiat page, post, or artifact.
+4. Newcomer submits a short response with a public URL, screenshot, copied excerpt, or written proof.
+5. Reviewer can evaluate the submission without needing private chats, wallet information, or non-public material.
+
+### Proof or reuse metric
+
+Primary metric:
+
+- Number of first-time contributors who submit a completed First Atomic Proof response.
+
+Secondary metrics:
+
+- Number of submissions that are reviewable on first pass.
+- Number of newcomer friction points discovered.
+- Number of useful clarity signals that identify what makes Post Fiat easier to understand.
+- Number of discovery signals that explain what brought a newcomer from passive interest to active exploration.
+
+### Approval or direction needed
+
+Confirm whether First Atomic Proof Options v1 is approved as a beginner-safe public activation path.
+
+Specifically, confirm:
+
+1. The official channel or destination where completed responses should be submitted.
+2. Whether all three options are approved for first-time contributors.
+3. Whether this page can be used as a lightweight public entry point before deeper Task Node onboarding.
+
+---
+
+## Opportunity 2: Completion Exemplar Card v1
+
+### Growth role
+
+Completion Exemplar Card v1 shows newcomers what a completed Task Node contribution looks like after the first action.
+
+Its growth value is pattern recognition.
+
+First Atomic Proof Options v1 answers:
+
+**What can I do first?**
+
+Completion Exemplar Card v1 answers:
+
+**What does completed Task Node work look like when it moves through Context, Tasks, Proof, Reputation, and Rewards?**
+
+### Intended reader
+
+A newcomer who is interested in contributing but needs to see the full completion pattern before trusting the process.
+
+This reader may be willing to participate, but does not yet understand how context becomes a task, how proof is submitted, or how completed work becomes reputation and rewards.
+
+### Destination assumption
+
+The reader should be directed toward the Task Node contribution loop after reviewing the exemplar.
+
+The assumed next step is not to copy the exact prior artifact, but to copy the completion pattern:
+
+1. Build context.
+2. Request or accept a bounded task.
+3. Complete the task.
+4. Package proof safely.
+5. Submit evidence.
+6. Answer verification.
+7. Review assessment, reward, and reputation signal.
+
+### Conversion path
+
+1. Newcomer reads Completion Exemplar Card v1.
+2. Newcomer sees one complete Task Node contribution pattern.
+3. Newcomer understands that the goal is not broad content creation, but bounded work with reviewable proof.
+4. Newcomer uses the exemplar to understand what evidence, screenshots, and completion signals are useful.
+5. Newcomer becomes more prepared to complete a Task Node contribution or submit a first atomic proof.
+
+### Proof or reuse metric
+
+Primary metric:
+
+- Number of newcomer submissions that reference the exemplar pattern.
+
+Secondary metrics:
+
+- Number of contributors who submit clearer proof after reviewing the exemplar.
+- Reduction in submissions that include private, unrelated, or non-reviewable evidence.
+- Number of reviewers who can use the exemplar as a teaching reference.
+- Number of first-time contributors who move from a First Atomic Proof into a fuller Task Node contribution.
+
+### Approval or direction needed
+
+Confirm whether Completion Exemplar Card v1 is approved as the standard public example for showing newcomers what a completed Task Node contribution pattern looks like.
+
+Specifically, confirm:
+
+1. Whether this exemplar can be linked alongside First Atomic Proof Options v1.
+2. Whether it should be treated as a newcomer education asset or reviewer education asset.
+3. Whether the Context → Tasks → Proof → Reputation → Rewards framing is approved for public-facing contributor activation.
+
+---
+
+## Recommended growth alignment
+
+The strongest near-term growth path is to pair these two assets together:
+
+**First Atomic Proof Options v1** gives the newcomer a small first action.
+
+**Completion Exemplar Card v1** shows the newcomer what the larger Task Node completion pattern looks like.
+
+This creates a simple activation ladder:
+
+1. Start with one small proof-backed response.
+2. Learn what good proof looks like.
+3. Understand how Task Node turns context into work.
+4. Submit safer, clearer evidence.
+5. Begin building portable reputation through completed contribution.
+
+---
+
+## Single approval ask
+
+Please approve or correct the four operating defaults required for public distribution:
+
+1. The official submission destination for completed First Atomic Proof responses.
+2. Whether Clarity Signal, Friction Signal, and Discovery Signal are all approved beginner proof options.
+3. Whether Completion Exemplar Card v1 should be positioned as newcomer-facing, reviewer-facing, or dual-use.
+4. Whether the public framing **Context → Tasks → Proof → Reputation → Rewards** is approved for contributor activation.
+
+Once these are confirmed, the two selected assets can function as a compact contributor activation path without creating a campaign, new doctrine, posting calendar, or broader onboarding system.
+
+---
+
+## Scope boundary
+
+This brief does not propose a posting calendar, official-channel campaign, speculative token claims, passive-income framing, or new Post Fiat doctrine.
+
+It only aligns two existing public assets into a practical growth decision artifact for Post Fiat as its own L1 blockchain.
+
+The goal is simple:
+
+**Turn newcomer interest into one small proof-backed action, then show how that action can mature into Task Node proof, portable reputation, and contribution-based rewards.**
