@@ -32,10 +32,6 @@ The core path is:
 
 **First Atomic Proof Options v1 → official proof-submission destination → reviewable response → Completion Exemplar Card v1 → fuller Task Node participation**
 
-The main bottleneck is not copy quality.
-
-The main bottleneck is operational trust: where the proof goes, what counts as acceptable evidence, who reviews it, and whether the public framing is approved.
-
 ## Approval defaults to confirm or correct
 
 Please approve or correct the following four defaults before wider distribution:
@@ -55,7 +51,7 @@ Please approve or correct the following four defaults before wider distribution:
 
 If these defaults are approved, the two-asset pair can become operationally live.
 
-If they are not approved, the next step is not a campaign. The next step is a lightweight intake and evidence standard.
+If they are not approved, the next step is not a campaign. The next step is a lightweight intake and review standard.
 
 ---
 
@@ -90,7 +86,10 @@ For v1 distribution, the key approval question is which path should be treated a
 
 ### Implementation intent
 
-The First Atomic Proof Options repository already includes two open implementation notes that clarify the intended future path.
+The First Atomic Proof Options repository already includes two open implementation notes that clarify the intended future path:
+
+- [Discord entry / verification step](https://github.com/DEX3333/FIrst-Atomic-Proof-Options-V1/issues/2)
+- [Pre-sign-in Task Node micro-task flow](https://github.com/DEX3333/FIrst-Atomic-Proof-Options-V1/issues/1)
 
 One issue proposes the page as a Discord entry or verification step, where a newcomer completes one lightweight proof action before being routed deeper into Task Node or contributor channels.
 
